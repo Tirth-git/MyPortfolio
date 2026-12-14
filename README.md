@@ -57,12 +57,13 @@ No frameworks and no build step.
 ## 🎯 What I do
 
 | Area | Focus |
-|------|-------|
-| **VAPT** | Recon → Scan → Exploit → Report |
-| **Red teaming** | Thinking like the adversary |
-| **Exploitation** | Privilege escalation and misconfigurations |
-| **Languages** | Python, Java, C++ |
-| **Toolkit** | Kali Linux, Bash, AWS, Windows, Git |
+|:-----|:------|
+| 🔍 **VAPT** | `Recon` ➜ `Scan` ➜ `Exploit` ➜ `Report` |
+| 🥷 **Red teaming** | `Think like the adversary` ⚔️ `End to end` |
+| 💀 **Exploitation** | `Misconfig` ➜ `PrivEsc` ➜ `root@target:~#` |
+| 📜 **Script writing** | `Python` ⚡ `Bash` ⚡ `Automate the boring, break faster` |
+| 💻 **Languages** | `Python` · `Java` · `C++` |
+| 🧰 **Toolkit** | `Kali Linux` · `Bash` · `AWS` · `Windows` · `Git` |
 
 ---
 
