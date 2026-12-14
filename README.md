@@ -60,7 +60,7 @@ No frameworks and no build step.
 |------|-------|
 | **VAPT** | Recon → Scan → Exploit → Report |
 | **Red teaming** | Thinking like the adversary |
-| **Linux exploitation** | Privilege escalation and misconfigurations |
+| **Exploitation** | Privilege escalation and misconfigurations |
 | **Languages** | Python, Java, C++ |
 | **Toolkit** | Kali Linux, Bash, AWS, Windows, Git |
 
