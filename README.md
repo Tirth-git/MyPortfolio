@@ -44,16 +44,6 @@ This is the source of my personal portfolio: my experience, skills, projects and
 
 No frameworks and no build step.
 
-## 🚀 Run it locally
-
-Download or clone this repository, then from its folder:
-
-```bash
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000` in your browser.
-
 ## 📂 Structure
 
 ```
